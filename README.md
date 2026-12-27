@@ -1,4 +1,5 @@
-<img width="1584" height="350" alt="image" src="https://github.com/user-attachments/assets/bfd12064-33f7-42f0-8626-91e460b10fa5" />
+<!-- <img width="1584" height="350" alt="image" src="https://github.com/user-attachments/assets/bfd12064-33f7-42f0-8626-91e460b10fa5" /> -->
+<img width="1584" height="350" alt="giffycanvas" src="https://github.com/user-attachments/assets/9c787520-26fe-4e30-9148-ec185f670a3a" />
 
 # Hi 👋 i'm Anel
 
