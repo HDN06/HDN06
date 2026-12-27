@@ -1,6 +1,9 @@
-# Hi, I'm Anel Eldho
+<img width="1584" height="350" alt="image" src="https://github.com/user-attachments/assets/bfd12064-33f7-42f0-8626-91e460b10fa5" />
+
+# Hi 👋 i'm Anel
 
 I'm a CSE undergraduate and student builder who enjoys turning ideas into things people can actually use.
+
 
 ## Areas of Interest
 
